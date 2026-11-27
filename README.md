@@ -1,5 +1,10 @@
 # Turkey Run — The Great Escape
 
+[![make.fun](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/thaotb30fec-dev/makefun-turkey-run-game/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/thaotb30fec-dev/makefun-turkey-run-game/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
+
+
 A turkey escape game for the make.fun bounty **turkey-run-game-01**. Thanksgiving morning, the
 farmer wants dinner — run 1000 metres across the farm to the forest gate and escape. It plays
 offline in a desktop browser from its own files: no network, no CDN, no image or audio files —
